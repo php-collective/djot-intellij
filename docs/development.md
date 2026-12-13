@@ -41,10 +41,13 @@ automatically published to JetBrains Marketplace and a GitHub release is created
    git push origin X.Y.Z
    ```
 
+   Creating the release in the GitHub UI with a new tag works too.
+
 4. GitHub Actions will automatically:
    - Build the plugin
    - Publish to JetBrains Marketplace
-   - Create a GitHub release with the zip attached
+   - Attach `djot-intellij-X.Y.Z.zip` to the GitHub release, creating the
+     release with generated notes if none exists yet
 
 ### Manual Publishing
 
